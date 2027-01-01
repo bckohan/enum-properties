@@ -54,7 +54,7 @@ jobs:
       with:
         just-version: 1.58.0
     - name: Install uv
-      uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+      uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
       with:
         enable-cache: true
     - name: Install Emacs
@@ -108,7 +108,7 @@ jobs:
       with:
         just-version: 1.58.0
     - name: Install uv
-      uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+      uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
       with:
         enable-cache: true
     - name: install-emacs-macos
@@ -161,12 +161,12 @@ jobs:
       with:
         just-version: 1.58.0
     - name: Install uv
-      uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+      uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
       with:
         enable-cache: true
     - name: install-vim-windows
       if: ${{ github.event.inputs.debug == 'true' }}
-      uses: rhysd/action-setup-vim@febef33995d6649302e9d88dda81e071b68f16a7
+      uses: rhysd/action-setup-vim@6bdd3f21930f4d3603cae241f2addd0df566dad8
     - name: Setup tmate session
       if: ${{ github.event.inputs.debug == 'true' }}
       uses: mxschmitt/action-tmate@35b54afac29c97fb54faba5b513f8fbd1882f113
@@ -204,7 +204,7 @@ jobs:
           python-version: '3.14'
 
       - name: Install uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
         with:
           enable-cache: true
       - name: Setup Just
@@ -226,7 +226,7 @@ jobs:
       - run: just coverage
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32
         with:
           use_oidc: true
           files:
